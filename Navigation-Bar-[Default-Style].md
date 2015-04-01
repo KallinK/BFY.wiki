@@ -63,7 +63,7 @@ Font awesome can be incorperated into your nav bar with the following tag
 
 You can replace the # with any of the available font awesome icons. A comprehensive list can be found [here](http://fortawesome.github.io/Font-Awesome/icons/). 
 
-ex
+example
 
           <a href="http://randomcs.com/live" target="new"><i class="fa fa-twitch"></i> Stream</a>
 
