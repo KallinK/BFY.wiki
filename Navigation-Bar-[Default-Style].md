@@ -58,10 +58,13 @@ Here is a nav bar without the drop down feature. Replace all of the # with the d
 ### Using Font Awesome
 
 Font awesome can be incorperated into your nav bar with the following tag
+
          <i class="fa fa-#"></i>
+
 You can replace the # with any of the available font awesome icons. A comprehensive list can be found [here](http://fortawesome.github.io/Font-Awesome/icons/). 
 
 ex
+
           <a href="http://randomcs.com/live" target="new"><i class="fa fa-twitch"></i> Stream</a>
 
 Be sure to include a space after the closing </i> tag because font awesome icons are treated like a character. 
