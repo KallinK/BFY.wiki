@@ -1,4 +1,4 @@
-The full width panel buttons may evolve into either panels or accordions in future revisions, but for now it remains a button characterized by the extension to the max width of the container.   
+The full width buttons may evolve into either panels or accordions in future revisions, but for now it remains a button characterized by the extension to the max width of the container.   
 
        <div class="panel-group" id="sidebar-accordion">
 	<a href="http://RandomCS.com/live" target="new">
