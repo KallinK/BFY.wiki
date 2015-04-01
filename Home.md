@@ -39,12 +39,19 @@ Navigation bars can be used in any section but we strongly recommend the "about"
 
 Slide shows or sliders can be used in any section and are fairly easy to implement into your BattleFY page.
 
-![](http://randomcs.com/img/RCSGit.jpg)
+![](http://randomcs.com/img/fullbutton.jpg)
+
+### [Full width Buttons](https://github.com/KallinK/BFY/wiki/Full-Width-Button)
+
+Full width buttons are a platform that we can build future features, but as for now they remain a button that fills the width of a section.
+
+
+
 
 Typography (In-Development)
 
 
 
-Full width Buttons (In-Development)
+
 
 General Buttons (In-Development)
