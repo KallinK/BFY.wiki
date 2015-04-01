@@ -5,3 +5,17 @@ We created this wiki to help BattleFY users personalize their tournament pages. 
 ## How to Use
 
 In order to use this code all you need to do is copy and paste into your tournaments overview code section. You can find the code section by clicking the <> icon in the appropriate section you wish to edit. Once you have pasted the code into the correct section, edit the links and images to reflect your tournament organization.
+
+## Current Features 
+
+Nav Bars
+
+Sliders (In-Development)
+
+Typography (In-Development)
+
+Additional Section (In-Development)
+
+Full width Buttons (In-Development)
+
+General Buttons (In-Development)
