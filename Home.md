@@ -1,6 +1,6 @@
 Welcome to the BFY community features wiki!
 
-We created this wiki to help BattleFY users personalize their tournament pages. We really enjoy eSports and pushing the boundaries of professionalism and coding and we really want to share what we have done with the community. As we develop new features we will add them to the wiki along with instructions on how to implement the features into your own BattleFY pages.
+We created this wiki to help BattleFY users personalize their tournament pages. We really enjoy eSports and pushing the boundaries of what we can do with code. We are really excited to share what we have done with the community. As we continue ti develop new features we will add them to the wiki along with instructions on how to implement the features into your own BattleFY pages.
 
 ## How to Use
 
