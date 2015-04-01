@@ -57,7 +57,7 @@ Here is a nav bar without the drop down feature. Replace all of the # with the d
 
 ### Using Font Awesome
 
-Font awesome can be incorperated into your nav bar with the following tag
+Font awesome can be incorporated into your nav bar with the following tag
 
          <i class="fa fa-#"></i>
 
