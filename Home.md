@@ -6,12 +6,19 @@ We created this wiki to help BattleFY users personalize their tournament pages. 
 
 In order to use this code all you need to do is copy and paste into your tournaments overview code section. You can find the code section by clicking the <> icon in the appropriate section you wish to edit. Once you have pasted the code into the correct section, edit the links and images to reflect your tournament organization.
 
+---
+
 First navigate to your tournaments overview section.
+
+---
 
 ![](http://randomcs.com/img/bfyhow.jpg)
 
+---
+
 Then paste the code from a desired feature to the appropriate section.
 
+---
 ![](http://randomcs.com/img/bfyhow2.jpg)
 
 ## Current Features 
