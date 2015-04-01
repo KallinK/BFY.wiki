@@ -16,13 +16,19 @@ Then paste the code from a desired feature to the appropriate section.
 
 ## Current Features 
 
-[Navigation Bars](https://github.com/KallinK/BFY/wiki/Navigation-Bar-%5BDefault-Style%5D)
+### [Additional Sections](https://github.com/KallinK/BFY/wiki/Additional-Sections)
+
+Additional sections gives tournament organizers the power to format their tournament information in a less restrictive way. 
+
+![](http://randomcs.com/img/sections.jpg)
+
+### [Navigation Bars](https://github.com/KallinK/BFY/wiki/Navigation-Bar-%5BDefault-Style%5D)
 
 Navigation bars can be used in any section but we strongly recommend the "about" section. 
 
 ![](http://randomcs.com/img/nav2.jpg)
 
-[Sliders](https://github.com/KallinK/BFY/wiki/Slideshow)
+### [Sliders](https://github.com/KallinK/BFY/wiki/Slideshow)
 
 Slide shows or sliders can be used in any section and are fairly easy to implement into your BattleFY page.
 
@@ -30,7 +36,7 @@ Slide shows or sliders can be used in any section and are fairly easy to impleme
 
 Typography (In-Development)
 
-Additional Section (In-Development)
+
 
 Full width Buttons (In-Development)
 
