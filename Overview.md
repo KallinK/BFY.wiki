@@ -8,7 +8,7 @@ In order to use this code all you need to do is copy and paste into your tournam
 
 ## Current Features 
 
-Nav Bars
+[Navigation Bars](https://github.com/KallinK/BFY/wiki/Navigation-Bar-%5BDefault-Style%5D)
 
 Sliders (In-Development)
 
