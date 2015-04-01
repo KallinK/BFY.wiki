@@ -1,4 +1,4 @@
-We built the slide show using bootstrap so the features would be in line with battleFY's style sheets. 
+We built the slide show using twitter bootstrap so the features would be in line with battleFY's style sheets. 
 
 Please note: In order for images to render correctly they must be hosted somewhere. We have included absolute links as a reference. 
 
