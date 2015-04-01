@@ -36,7 +36,7 @@ We wanted to be able to add a simple navigation bar to our BFY pages so this was
      </nav>
      <!-- Nav Bar End -->
 
-####  Simple Nav w/out Dropdown
+####  Simple Nav with out Dropdown
 
 Here is a nav bar without the drop down feature. Replace all of the # with the desired URLs and paste this into your code section. 
 
@@ -45,12 +45,22 @@ Here is a nav bar without the drop down feature. Replace all of the # with the d
     <!-- Collect the nav links, forms, and other content for toggling -->
     <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
       <ul class="nav navbar-nav">
-        <li><a href="#" target="new">RCS Website</a></li>
-        <li><a href="#" target="new">About the RCS</a></li>
-        <li><a href="#" target="new">Register</a></li>
-        <li><a href="#" target="new"><i class="fa fa-twitch"></i> Stream</a></li>
+        <li><a href="#" target="new">Page Name</a></li>
+        <li><a href="#" target="new">Goku</a></li>
+        <li><a href="#" target="new">Vegeeta</a></li>
+        <li><a href="#" target="new">Krillen</a></li>
       </ul>  
      </div><!-- /.navbar-collapse -->
      </div><!-- /.container-fluid -->
      </nav>
      <!-- Nav Bar End -->
+
+### Using Font Awesome
+
+Font awesome can be incorperated into your nav bar with the following tag
+    <i class="fa fa-#"></i>
+You can replace the # with any of the available font awesome icons. A comprehensive list can be found [here](http://fortawesome.github.io/Font-Awesome/icons/). 
+ex
+    <li><a href="http://randomcs.com/live" target="new"><i class="fa fa-twitch"></i> Stream</a></li>
+
+Be sure to include a space after the closing </i> tag because font awesome icons are treated like a character. 
