@@ -2,8 +2,10 @@ Welcome to the BFY wiki!
 
 
 
-## Nav Bars
+## Navigation Bars [Default]
 
+We wanted to be able to add a simple navigation bar to our BFY pages so this was among the first projects we developed. The navigation bar below utilizes BFY's style sheets to format itself and is mobile responsive (sort of). It also includes target=new so users remain on the tournament page and links open in a new tab. We also included a reference to a font awesome so users can see how it is incorporated. 
+ 
     <!-- Nav Bar -->
     <nav class="navbar navbar-default">
     <div class="container-fluid">
