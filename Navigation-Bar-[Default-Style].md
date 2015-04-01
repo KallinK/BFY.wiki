@@ -35,3 +35,22 @@ We wanted to be able to add a simple navigation bar to our BFY pages so this was
      </div><!-- /.container-fluid -->
      </nav>
      <!-- Nav Bar End -->
+
+####  Simple Nav w/out Dropdown
+
+Here is a nav bar without the drop down feature. Replace all of the # with the desired URLs and paste this into your code section. 
+
+    <nav class="navbar navbar-default">
+    <div class="container-fluid">
+    <!-- Collect the nav links, forms, and other content for toggling -->
+    <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+      <ul class="nav navbar-nav">
+        <li><a href="#" target="new">RCS Website</a></li>
+        <li><a href="#" target="new">About the RCS</a></li>
+        <li><a href="#" target="new">Register</a></li>
+        <li><a href="#" target="new"><i class="fa fa-twitch"></i> Stream</a></li>
+      </ul>  
+     </div><!-- /.navbar-collapse -->
+     </div><!-- /.container-fluid -->
+     </nav>
+     <!-- Nav Bar End -->
