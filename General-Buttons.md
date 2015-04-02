@@ -109,3 +109,17 @@ Drop-down buttons can be implemented into any button.
 - The ul tag starts the drop-down buttons. 
 - The li tags are the drop-down buttons.
 - The divider class creates a separated button.
+
+### Using Font Awesome
+
+Font awesome can be incorporated into your buttons with the following tag
+
+         <i class="fa fa-#"></i>
+
+You can replace the # with any of the available font awesome icons. A comprehensive list can be found [here](http://fortawesome.github.io/Font-Awesome/icons/). 
+
+example
+
+          <a type="button" class="btn btn-info" href="#" target="_new"><i class="fa fa-twitch"></i> Live Stream</a>
+
+Be sure to include a space after the closing </i> tag because font awesome icons are treated like a character. 
