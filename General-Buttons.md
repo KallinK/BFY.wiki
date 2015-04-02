@@ -18,7 +18,7 @@ We have also included target="_new" so pages will open in new browser tags.
 
 Button groups are similar to nav bars but less code intensive and more reliable in BFY subsequent sections.
 
-![](http://randomcs.com/img/btngroup.jpg)
+[![](http://randomcs.com/img/btngroup.jpg)](http://randomcs.com/img/btngroup.jpg)
 
       <!-- Btn Group -->
       <div class="btn-group" role="group" aria-label="...">
@@ -33,7 +33,7 @@ Button groups are similar to nav bars but less code intensive and more reliable 
 
 ### Button Colors 
 
-![](http://randomcs.com/img/btncolors.jpg)
+[![](http://randomcs.com/img/btncolors.jpg)](http://randomcs.com/img/btncolors.jpg)
 
 White btn-default
 
@@ -61,7 +61,7 @@ Red btn-danger
 
 ### Sizes
 
-![](http://randomcs.com/img/btnsizes.jpg)
+[![](http://randomcs.com/img/btnsizes.jpg)](http://randomcs.com/img/btnsizes.jpg)
 
 Extra Small: btn-xs
 
@@ -86,7 +86,7 @@ Large: btn-lg
 
 ### Button Drop-down 
 
-![](http://randomcs.com/img/btndropdown.jpg)
+[![](http://randomcs.com/img/btndropdown.jpg)](http://randomcs.com/img/btndropdown.jpg)
 
 Drop-down buttons can be implemented into any button. 
 
