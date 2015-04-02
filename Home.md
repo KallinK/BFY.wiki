@@ -41,6 +41,12 @@ Slide shows or sliders can be used in any section and are fairly easy to impleme
 
 ![](http://randomcs.com/img/RCSGit.jpg)
 
+### [General Buttons](https://github.com/KallinK/BFY/wiki/General-Buttons)
+
+Format your page with buttons in varying colors, sizes, and applications.  
+
+![](http://randomcs.com/img/btncolors.jpg)
+
 ### [Full width Buttons](https://github.com/KallinK/BFY/wiki/Full-Width-Button)
 
 Full width buttons are a platform that we can build future features, but as for now they remain a button that fills the width of a section.
@@ -50,9 +56,3 @@ Full width buttons are a platform that we can build future features, but as for 
 
 
 Typography (In-Development)
-
-
-
-
-
-General Buttons (In-Development)
